@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Local ADK state & secrets
+.adk/
+.env
+.env.local
+*.local.env
+
+# Testing & linting
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+e2e_results.json
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/

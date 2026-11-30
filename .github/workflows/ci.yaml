@@ -1,0 +1,40 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  security:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Secret scanning (gitleaks)
+        uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v3
+      - name: Install dependencies
+        run: uv venv .venv --python 3.12 && uv pip install --python .venv/bin/python -e ".[dev]"
+      - name: Lint (ruff)
+        run: make lint
+      - name: Unit & MCP tests (offline)
+        run: make test
+      - name: Smoke test weekly digest generator (offline MCP mode)
+        run: PYTHONPATH=mcp_youtube_lca_lci:. .venv/bin/python3 scripts/run_weekly_digest.py --mode mcp-only --output-dir /tmp/weekly-smoke

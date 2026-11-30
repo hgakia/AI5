@@ -1,0 +1,56 @@
+{
+  "appName": "lca_lci_advisor",
+  "icon": "📈",
+  "title": "LCA & LCI YouTube Advisor",
+  "subtitle": "Radar Semanal YouTube BR (4 Pilares: Vídeos · Gross-Up CDB · Basileia/FGC · Carência CMN)",
+  "badge": "ADK 2.x · Multi-Agent + MCP YouTube",
+  "welcomeTitle": "Olá! Vamos auditar as melhores LCAs e LCIs dos vídeos do YouTube desta semana?",
+  "welcomeDesc": "Interface Executiva conectada ao servidor MCP de <strong>Análise Semanal do YouTube & Renda Fixa BR</strong>, exibindo apenas o relatório final auditado pelo <em>Quality Critic (LLM-as-Judge)</em>.",
+  "inputPlaceholder": "Pergunte sobre as melhores LCAs e LCIs da semana, gross-up de CDB, Basileia/FGC ou carência CMN...",
+  "collectorLabel": "2. Collector (7 Tools MCP YouTube/BCB/FGC)",
+  "primarySelectorLabel": "Tipo de Ativo Isento de IR",
+  "primaryOptions": [
+    {"label": "Todas (LCA + LCI)", "value": "TODOS"},
+    {"label": "Apenas LCA (Agronegócio · carência mín. 270d)", "value": "LCA"},
+    {"label": "Apenas LCI (Imobiliário · carência mín. 365d)", "value": "LCI"}
+  ],
+  "secondarySelectorLabel": "Indexador de Rentabilidade",
+  "secondaryOptions": [
+    {"label": "Todos os Indexadores (CDI, IPCA+, Prefixado)", "value": "TODOS"},
+    {"label": "Pós-fixado (% do CDI)", "value": "CDI"},
+    {"label": "Inflação (IPCA + taxa real)", "value": "IPCA"},
+    {"label": "Prefixado (% ao ano)", "value": "PREFIXADO"}
+  ],
+  "quickActions": [
+    {
+      "icon": "🏆",
+      "title": "Top Melhores da Semana (4 Pilares)",
+      "desc": "Cruza vídeos do YouTube (7d), Gross-Up CDB, Basileia/FGC e CMN",
+      "template": "Gere o ranking semanal completo das melhores ofertas do tipo {primary} com indexador {secondary} analisando os vídeos do YouTube dos últimos 7 dias nos 4 pilares."
+    },
+    {
+      "icon": "🛡️",
+      "title": "Filtro Conservador (AAA / Basileia Alta)",
+      "desc": "Prioriza bancos sólidos S1/AA+ com cobertura FGC e liquidez",
+      "template": "Quais são as melhores opções de {primary} ({secondary}) dos últimos 7 dias no YouTube para perfil CONSERVADOR, priorizando Basileia alta e liquidez pós-carência?"
+    },
+    {
+      "icon": "📺",
+      "title": "Radar Semanal do YouTube",
+      "desc": "Lista os vídeos analisados na semana, canais e consenso de taxas",
+      "template": "Quais vídeos do YouTube sobre LCA e LCI foram analisados nos últimos 7 dias e quais ofertas tiveram maior consenso entre os canais?"
+    },
+    {
+      "icon": "⚖️",
+      "title": "Ranking com Pesos Customizados",
+      "desc": "Simula 45% Rentabilidade, 35% Solidez/FGC e 20% Liquidez CMN",
+      "template": "Faça um ranking das melhores ofertas de {primary} ({secondary}) da semana dando 45% de peso para rentabilidade líquida/gross-up CDB, 35% para solidez/Basileia/FGC e 20% para liquidez/carência CMN."
+    }
+  ],
+  "starterPrompts": [
+    "Quais são as melhores LCAs e LCIs desta semana segundo os vídeos do YouTube?",
+    "Uma LCA de 94% do CDI por 270 dias equivale a qual taxa de CDB tributado?",
+    "Compare a solidez (Basileia e FGC) do Banco ABC Brasil, Daycoval, Inter e Banco Master",
+    "Como funciona a carência mínima da Resolução CMN 5.119/2024 e o limite do FGC?"
+  ]
+}

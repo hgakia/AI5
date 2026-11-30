@@ -1,0 +1,70 @@
+name: weekly-lca-lci-youtube-digest
+
+on:
+  schedule:
+    # Toda segunda-feira às 08:00 BRT (11:00 UTC)
+    - cron: "0 11 * * 1"
+  workflow_dispatch:
+    inputs:
+      janela_dias:
+        description: "Janela de análise de vídeos no YouTube (em dias)"
+        required: false
+        default: "7"
+      tipo_ativo:
+        description: "Tipo de ativo (TODOS, LCA, LCI)"
+        required: false
+        default: "TODOS"
+      indexador:
+        description: "Indexador (TODOS, CDI, IPCA, PREFIXADO)"
+        required: false
+        default: "TODOS"
+      enable_live_youtube:
+        description: "Buscar vídeos ao vivo no YouTube + taxas BCB SGS"
+        required: false
+        default: "true"
+
+permissions:
+  contents: write
+
+jobs:
+  weekly-digest:
+    runs-on: ubuntu-latest
+    env:
+      GOOGLE_GENAI_USE_VERTEXAI: "FALSE"
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+      YOUTUBE_CHANNEL_IDS: ${{ vars.YOUTUBE_CHANNEL_IDS }}
+      ENABLE_LIVE_HTTP_FETCH: ${{ inputs.enable_live_youtube || 'true' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: astral-sh/setup-uv@v3
+
+      - name: Install dependencies
+        run: uv venv .venv --python 3.12 && uv pip install --python .venv/bin/python -e ".[dev]"
+
+      - name: Run weekly YouTube LCA & LCI multi-agent analysis
+        run: |
+          PYTHONPATH=mcp_youtube_lca_lci:. .venv/bin/python3 scripts/run_weekly_digest.py \
+            --janela-dias "${{ inputs.janela_dias || '7' }}" \
+            --tipo-ativo "${{ inputs.tipo_ativo || 'TODOS' }}" \
+            --indexador "${{ inputs.indexador || 'TODOS' }}" \
+            --mode auto
+
+      - name: Upload weekly digest artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: weekly-lca-lci-digest
+          path: reports/weekly/
+
+      - name: Commit weekly report to repository
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reports/weekly/
+          if git diff --cached --quiet; then
+            echo "No weekly digest changes to commit."
+          else
+            git commit -m "chore(weekly): atualizar boletim semanal LCA & LCI [skip ci]"
+            git push
+          fi

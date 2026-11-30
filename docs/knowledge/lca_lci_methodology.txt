@@ -1,0 +1,40 @@
+BASE DE CONHECIMENTO REGULATÓRIA E METODOLÓGICA — LCA & LCI YOUTUBE INVESTMENT ADVISOR
+
+1. CONCEITO DE LCA E LCI NO MERCADO BRASILEIRO
+- LCA (Letra de Crédito do Agronegócio): título de renda fixa privada emitido por instituições financeiras para financiar atividades do agronegócio (Lei nº 11.033/2004).
+- LCI (Letra de Crédito Imobiliário): título de renda fixa privada com lastro em créditos imobiliários garantidos por hipoteca ou alienação fiduciária (Lei nº 10.931/2004).
+- Isenção Tributária PF: rendimentos de LCA e LCI são 100% isentos de Imposto de Renda (IR) e IOF para investidores Pessoa Física no Brasil.
+
+2. TABELA REGRESSIVA DE IR E CÁLCULO DE EQUIVALÊNCIA CDB (GROSS-UP)
+- Aplicações tributadas como CDB e Tesouro Direto sofrem incidência de IR sobre o rendimento conforme o prazo:
+  * Até 180 dias: 22,5%
+  * De 181 a 360 dias: 20,0%
+  * De 361 a 720 dias: 17,5%
+  * Acima de 720 dias: 15,0%
+- Fórmula Pós-Fixada (% CDI): Equivalente CDB (% CDI) = Taxa LCA/LCI (% CDI) / (1 - Alíquota IR).
+  Exemplo: LCA de 94% do CDI em 270 dias (IR 20%) equivale a CDB de 117,50% do CDI.
+- Fórmula Composta (Prefixado / IPCA+): r_bruto = (1 + ((1 + r_liq)^n - 1) / (1 - IR))^(1/n) - 1, onde n = prazo_dias / 365.
+
+3. RESOLUÇÃO CMN Nº 5.119/2024 (PRAZOS MÍNIMOS E LASTRO)
+- O Conselho Monetário Nacional (CMN) estabeleceu prazos mínimos mais rigorosos de vencimento/carência:
+  * LCA (CDI ou Prefixado): mínimo de 9 meses (270 dias); atualizada por índice de preços: mínimo 12 meses (365 dias).
+  * LCI (CDI ou Prefixado): mínimo de 12 meses (365 dias); atualizada mensalmente por índice de preços: 36 meses (1.095 dias).
+- Liquidez: após cumprida a carência legal, algumas emissões permitem resgate diário (DIARIA_APOS_CARENCIA), enquanto outras só liquidam no vencimento (NO_VENCIMENTO).
+
+4. FGC (FUNDO GARANTIDOR DE CRÉDITOS) E FGCoop
+- Garantia de até R$ 250.000,00 por CPF/CNPJ por instituição ou conglomerado financeiro (somando principal + juros acumulados).
+- Teto global de R$ 1.000.000,00 a cada período de 4 anos (renovável).
+- Cooperativas de crédito (ex.: Sicredi, Sicoob) possuem cobertura equivalente pelo FGCoop.
+
+5. SOLIDEZ BANCÁRIA (BCB IF.data)
+- Índice de Basileia: mede a relação entre capital próprio e ativos ponderados pelo risco. Piso regulatório do Banco Central: 11%. Instituições conservadoras geralmente operam acima de 14%–16%.
+- Índice de Imobilização: mede o comprometimento do patrimônio líquido em ativos permanentes. Teto regulatório do BCB: 50% (quanto menor, melhor).
+- Alerta de "Taxa Fora da Curva": ofertas muito acima da média de mercado frequentemente refletem prêmio de risco de emissor mais elevado; devem ser limitadas estritamente abaixo do teto do FGC (incluindo projeção de juros).
+
+6. METODOLOGIA DOS 4 PILARES DO RADAR SEMANAL YOUTUBE
+- Pilar 1: Coleta semanal (últimos 7 dias) de vídeos de canais brasileiros de renda fixa no YouTube (API v3 ou RSS + transcrições PT-BR).
+- Pilar 2: Normalização de taxas e cálculo exato de equivalência CDB (Gross-Up) ancorado nas séries BCB SGS (Selic 432, CDI 4389, IPCA 13522).
+- Pilar 3: Cruzamento com solidez financeira do emissor (Basileia, Imobilização, Rating, FGC).
+- Pilar 4: Validação de liquidez, carência CMN 5.119/2024 e condições comerciais (aplicação mínima, corretoras).
+- Pesos padrão do Score Consolidado (0–10): Rentabilidade/Gross-Up CDB 35%, Solidez/Basileia/FGC 30%, Liquidez/Carência CMN 20%, Consenso/Recência YouTube 15%.
+- Compliance CVM: caráter estritamente educacional e informativo (Resolução CVM nº 20/2021).
