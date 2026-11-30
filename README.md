@@ -5,7 +5,7 @@
 ![Schedule](https://img.shields.io/badge/GitHub%20Actions-Cron%20Semanal-2088FF)
 ![License](https://img.shields.io/badge/license-Apache--2.0-blue)
 
-**Sistema Multi-Agente construído com Google ADK 2.x e Model Context Protocol (MCP), inspirado na arquitetura de 4 pilares do [`bacen-financial-advisor`](https://github.com/marco-mallagoli/bacen-financial-advisor), que analisa semanalmente vídeos do YouTube brasileiro e audita (via LLM-as-Judge) os melhores investimentos em LCA e LCI no mercado brasileiro.**
+**Sistema Multi-Agente construído com Google ADK 2.x e Model Context Protocol (MCP) que analisa semanalmente vídeos do YouTube brasileiro e audita (via LLM-as-Judge) os melhores investimentos em LCA e LCI no mercado brasileiro.**
 
 > **Stack:** Google ADK 2.x (Python), Gemini Flash & Gemini Pro, MCP (`StreamableHTTP` + Polars RAM), YouTube Data API v3 / RSS + Transcrições PT-BR, Séries Macro Oficiais BCB SGS (Selic/CDI/IPCA), Automação Semanal via GitHub Actions (`cron`), Interface Executiva Web (`/app`), Guardrails (Local + Model Armor), Redação PII LGPD (Regex + Cloud DLP), Cloud Logging e Cloud Trace.
 
