@@ -52,7 +52,7 @@ jobs:
             --mode auto
 
       - name: Upload weekly digest artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: weekly-lca-lci-digest
           path: reports/weekly/
