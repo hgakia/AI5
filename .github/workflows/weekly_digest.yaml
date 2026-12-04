@@ -36,7 +36,7 @@ jobs:
       YOUTUBE_CHANNEL_IDS: ${{ vars.YOUTUBE_CHANNEL_IDS }}
       ENABLE_LIVE_HTTP_FETCH: ${{ inputs.enable_live_youtube || 'true' }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - uses: astral-sh/setup-uv@v3
 
