@@ -1,4 +1,4 @@
-# Boletim Semanal LCA & LCI — Semana 2026-W52
+# Boletim Semanal LCA & LCI — Semana 2026-W53
 
 > **Janela analisada:** últimos 7 dias | **Tipo:** `TODOS` | **Indexador:** `TODOS` | **Perfil:** `TODOS` | **Origem dos dados:** `fallback_seed_ram`
 
@@ -34,12 +34,12 @@ Ranking Semanal Consolidado (4 Pilares | últimos 7 dias | Tipo: TODOS | Indexad
 
 | Data | Canal | Título do Vídeo | Ofertas Citadas | Link |
 |---|---|---|---|---|
-| 2026-12-20 | Renda Fixa na Prática (BR) | TOP 5 MELHORES LCAs e LCIs DA SEMANA (Até 94,5% do CDI Isento de IR!) | 3 | [Assistir](https://www.youtube.com/watch?v=yt_lca_sem_01) |
-| 2026-12-19 | Radar Bancário & Crédito Privado | CUIDADO COM TAXAS ALTAS! Análise Basileia + FGC das LCIs e LCAs da Semana | 4 | [Assistir](https://www.youtube.com/watch?v=yt_lca_sem_02) |
-| 2026-12-18 | Finanças Estratégicas BR | LCA e LCI IPCA+ ou PREFIXADA? As Melhores Taxas Isentas de IR para 2026/2029 | 3 | [Assistir](https://www.youtube.com/watch?v=yt_lca_sem_03) |
-| 2026-12-17 | Investidor Conservador BR | MELHORES LCIs e LCAs DE BANCÕES COM LIQUIDEZ APÓS CARÊNCIA (BB, Caixa e Itaú) | 3 | [Assistir](https://www.youtube.com/watch?v=yt_lca_sem_04) |
-| 2026-12-16 | Renda Fixa na Prática (BR) | SOFISA DIRETO vs DAYCOVAL vs SICREDI: Onde Render Mais na LCA Isenta? | 4 | [Assistir](https://www.youtube.com/watch?v=yt_lca_sem_05) |
-| 2026-12-15 | Finanças Estratégicas BR | RESUMÃO DA SEMANA: Qual LCA/LCI Bate CDB de 115% do CDI Hoje? | 2 | [Assistir](https://www.youtube.com/watch?v=yt_lca_sem_06) |
+| 2026-12-27 | Renda Fixa na Prática (BR) | TOP 5 MELHORES LCAs e LCIs DA SEMANA (Até 94,5% do CDI Isento de IR!) | 3 | [Assistir](https://www.youtube.com/watch?v=yt_lca_sem_01) |
+| 2026-12-26 | Radar Bancário & Crédito Privado | CUIDADO COM TAXAS ALTAS! Análise Basileia + FGC das LCIs e LCAs da Semana | 4 | [Assistir](https://www.youtube.com/watch?v=yt_lca_sem_02) |
+| 2026-12-25 | Finanças Estratégicas BR | LCA e LCI IPCA+ ou PREFIXADA? As Melhores Taxas Isentas de IR para 2026/2029 | 3 | [Assistir](https://www.youtube.com/watch?v=yt_lca_sem_03) |
+| 2026-12-24 | Investidor Conservador BR | MELHORES LCIs e LCAs DE BANCÕES COM LIQUIDEZ APÓS CARÊNCIA (BB, Caixa e Itaú) | 3 | [Assistir](https://www.youtube.com/watch?v=yt_lca_sem_04) |
+| 2026-12-23 | Renda Fixa na Prática (BR) | SOFISA DIRETO vs DAYCOVAL vs SICREDI: Onde Render Mais na LCA Isenta? | 4 | [Assistir](https://www.youtube.com/watch?v=yt_lca_sem_05) |
+| 2026-12-22 | Finanças Estratégicas BR | RESUMÃO DA SEMANA: Qual LCA/LCI Bate CDB de 115% do CDI Hoje? | 2 | [Assistir](https://www.youtube.com/watch?v=yt_lca_sem_06) |
 
 ---
 
